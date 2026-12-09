@@ -1,0 +1,57 @@
+name: Feature Request
+description: Suggest an improvement or a new job for YCT Cleanup Crons.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement! Please give as much context as you can.
+
+        Note: jobs that delete `conversation_files` records are out of scope for this project by design
+        (see the README section *File records are never deleted*).
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - retention job
+        - session-cleanup job
+        - status-update job
+        - New job
+        - Configuration
+        - Docker image / deployment
+        - Documentation / CI / tooling
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Is your feature request related to a problem? Describe it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What would you like to happen? Include example SQL or configuration if relevant.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+    validations:
+      required: false

@@ -1,0 +1,18 @@
+# Usage:
+#
+#   cp .env.example .env    # then set DATABASE_URL in .env
+#   docker compose up -d
+#
+# All settings are read from .env; see .env.example for the full list.
+# Never put real credentials in this file.
+
+services:
+  yct-cleanup-crons:
+    image: rjyspl/yct-cleanup-crons:latest
+    build: .
+    container_name: yct-cleanup-crons
+    env_file:
+      - .env
+    restart: unless-stopped
+    # Lets an in-progress batch finish and commit on shutdown.
+    stop_grace_period: 1m

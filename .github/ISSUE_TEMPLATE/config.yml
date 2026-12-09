@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability
+    url: https://github.com/Yukthi-Systems/YCT-Cleanup-Crons/security/policy
+    about: Please report security vulnerabilities privately — see SECURITY.md. Do not open a public issue.
+  - name: Community Discord
+    url: https://discord.com/invite/2BS7Z4FhJ
+    about: Ask questions and chat with the community.
+  - name: Email
+    url: mailto:connect@yukthi.com
+    about: Reach the maintainers directly.

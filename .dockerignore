@@ -1,0 +1,10 @@
+.git/
+.github/
+bin/
+docs/
+docker-compose.yml
+*.md
+*.test
+*.out
+.env
+.env.*

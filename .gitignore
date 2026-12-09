@@ -1,0 +1,19 @@
+# Build output
+/bin/
+/yct-cleanup-crons
+
+# Go test artifacts
+*.test
+*.out
+coverage.*
+
+# Environment files — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
